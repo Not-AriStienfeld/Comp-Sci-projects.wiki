@@ -1,4 +1,4 @@
-* Welcome to the Comp-Sci-projects wiki!
+Welcome to the Comp-Sci-projects wiki!
 
 
 * Your password is your git token.
